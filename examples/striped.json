@@ -1,0 +1,16 @@
+{
+	"seed": "demo",
+	"count": 8,
+	"output": ["pdf", "page", "photo", "truth"],
+	"invoice": {
+		"language": { "oneOf": ["de", "fr"] },
+		"currency": "CHF",
+		"numbers": "1'234.50",
+		"lines": { "from": 5, "to": 12, "step": 1 },
+		"look": { "table": "stripes", "size": { "from": 8, "to": 10 } }
+	},
+	"photo": {
+		"preset": { "oneOf": ["kitchen", "train"] },
+		"camera": { "roll": { "from": -5, "to": 5 } }
+	}
+}

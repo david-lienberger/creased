@@ -1,0 +1,7 @@
+{
+	"seed": "same",
+	"count": 1,
+	"output": ["photo", "truth"],
+	"invoice": { "language": "en", "currency": "EUR" },
+	"photo": { "preset": "kitchen", "camera": { "shake": { "length": 6, "angle": 30 } } }
+}

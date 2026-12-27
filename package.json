@@ -1,0 +1,30 @@
+{
+	"name": "creased",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Invents invoices and photographs them: folded, badly lit, and with the position of every word.",
+	"license": "MIT",
+	"type": "module",
+	"engines": {
+		"node": ">=22.18"
+	},
+	"scripts": {
+		"make": "node src/cli.ts make",
+		"photo": "node src/cli.ts photo",
+		"docs": "node docs/make.ts",
+		"test": "vitest run",
+		"check": "tsc --noEmit",
+		"format": "prettier --write ."
+	},
+	"dependencies": {
+		"@napi-rs/canvas": "^1.2.1",
+		"pdf-lib": "^1.17.1",
+		"pdfjs-dist": "^6.5.438"
+	},
+	"devDependencies": {
+		"@types/node": "^22.0.0",
+		"prettier": "^3.4.2",
+		"typescript": "~6.0.3",
+		"vitest": "^5.1.2"
+	}
+}

@@ -1,0 +1,6 @@
+{
+	"seed": "mistake",
+	"count": 6,
+	"output": ["pdf", "truth"],
+	"invoice": { "mistake": { "oneOf": ["line", "sum", "twice"] } }
+}
